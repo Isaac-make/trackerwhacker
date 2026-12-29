@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-29T01:13:45.994Z",
+  "updated": "2026-12-29T15:36:37.515Z",
   "quotes": {
     "VUSA.L": {
-      "price": 109.595,
-      "raw": 109.595,
+      "price": 109.598,
+      "raw": 109.598,
       "currency": "GBP",
-      "time": "2026-12-24T12:35:06.000Z",
+      "time": "2026-12-29T15:21:30.000Z",
       "name": "Vanguard S&P 500 UCITS ETF"
     },
     "SGLN.L": {
-      "price": 55.19,
-      "raw": 5519,
+      "price": 54.2,
+      "raw": 5420,
       "currency": "GBp",
-      "time": "2026-12-24T12:35:19.000Z",
+      "time": "2026-12-29T15:19:40.000Z",
       "name": "iShares Physical Gold ETC"
     }
   }
